@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
 import { NavPages } from "../components/navPages";
-import arena from "../assets/arenaPokemon.png";
 import missao1 from "../assets/inventario/missao1.png";
 import missao2 from "../assets/inventario/missao2.png";
 import missao3 from "../assets/inventario/missao3.png";
@@ -27,14 +26,14 @@ export function Inventario() {
 
     return (
         <main className="relative min-h-screen bg-black flex flex-col items-center justify-center p-8 pt-24">
-            <img src={arena} alt="plano de fundo de arena pokemon" aria-hidden="true" className="absolute inset-0 w-full h-full object-cover z-0 blur-sm" />
+            
 
             <section aria-labelledby="titulo-inventario" className="relative z-10 text-center">
                 <h1 id="titulo-inventario" className="text-5xl font-bold text-white mb-10" style={{ textShadow: '2px 2px 4px #000000' }}>
                     Minhas Insígnias
                 </h1>
 
-                <ul className="flex flex-wrap justify-center gap-6 p-6 bg-gray-900 bg-opacity-70 rounded-lg border-2 border-yellow-500">
+                <ul className="flex flex-wrap justify-center gap-6 p-6 bg-gray-900 bg-opacity-70 rounded-lg border-2 border-[#B03CAA]">
                     {insignias.length > 0 ? (
                         insignias.map((insigniaNum) => (
                             <li key={insigniaNum} className="flex flex-col items-center justify-center bg-white w-35 h-35 rounded-xl shadow p-2">
@@ -56,9 +55,7 @@ export function Inventario() {
                 </ul>
             </section>
 
-            <div className="absolute bottom-0 w-full">
-                <NavPages />
-            </div>
+           
         </main>
     );
 }
